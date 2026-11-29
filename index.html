@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Utama -->
+  <title>Kevin Khairurrajwa: Website Portofolio Pribadi | Multimedia Specialist</title>
+  <meta name="description" content="Website portofolio pribadi Kevin Khairurrajwa Supriyatna. Multimedia Specialist & Creative Producer di Bandung: Graphic Design, Videography & Editing, Photography, dan AI Workflow.">
+  <meta name="keywords" content="portofolio website, website portofolio pribadi, Kevin Khairurrajwa, Kevin Khairurrajwa Supriyatna, multimedia specialist bandung, portofolio desain grafis, portofolio video editor">
+  <meta name="author" content="Kevin Khairurrajwa Supriyatna">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kevinkhairurrajwa.github.io/">
+
+  <!-- Tag Verifikasi Google Search Console (nanti tempel di bawah baris ini) -->
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <!-- Open Graph (Pratinjau Media Sosial & WhatsApp) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kevinkhairurrajwa.github.io/">
+  <meta property="og:title" content="Kevin Khairurrajwa: Website Portofolio Pribadi">
+  <meta property="og:description" content="Website portofolio pribadi menampilkan koleksi karya desain grafis, videografi, fotografi dokumenter, dan produksi multimedia di Bandung.">
+  <meta property="og:image" content="https://kevinkhairurrajwa.github.io/favicon.png">
+
+  <!-- Schema.org JSON-LD (Entitas Profil untuk Google) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kevin Khairurrajwa Supriyatna",
+    "alternateName": "Kevin Khairurrajwa",
+    "jobTitle": "Multimedia Specialist & Creative Producer",
+    "url": "https://kevinkhairurrajwa.github.io/",
+    "email": "mailto:kevinkhairurrajwa855@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Bandung",
+      "addressRegion": "Jawa Barat",
+      "addressCountry": "ID"
+    },
+    "sameAs": [
+      "https://www.kevinkhairurrajwa.site/",
+      "https://www.linkedin.com/in/kevin-khairurrajwa",
+      "https://www.youtube.com/@kevinkhaa",
+      "https://www.instagram.com/kevinkhaa_09/",
+      "https://www.behance.net/kevinkhaa",
+      "https://scholar.google.com/citations?user=D5rusTEAAAAJ&hl=en"
+    ]
+  }
+  </script>
+
+  <!-- Font Sesuai Brand -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #001b2c;
+      --surface: #04293f;
+      --accent: #004e64;
+      --gold: #f1c232;
+      --text: #f9f9f9;
+      --muted: #b8cdd9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(0, 78, 100, 0.95);
+      backdrop-filter: blur(8px);
+      padding: 1rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 800;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 1.05rem;
+    }
+    .brand img { width: 30px; height: 30px; border-radius: 6px; object-fit: cover; }
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 1.25rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    nav a:hover { color: var(--gold); }
+    main { max-width: 1050px; margin: 0 auto; padding: 3rem 5%; }
+    section { margin-bottom: 4rem; }
+    .hero { padding: 2.5rem 0 1.5rem; }
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: var(--gold);
+      padding: 0.3rem 0.85rem;
+      border-radius: 99px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+    h1, h2, h3 { font-family: 'Montserrat', sans-serif; line-height: 1.25; }
+    h1 { font-size: clamp(2rem, 5vw, 3.1rem); margin-bottom: 1rem; }
+    h2 {
+      font-size: 1.65rem;
+      margin-bottom: 1.25rem;
+      border-left: 4px solid var(--gold);
+      padding-left: 0.75rem;
+    }
+    .lead { color: var(--muted); max-width: 740px; font-size: 1.05rem; margin-bottom: 1.75rem; }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 0.85rem; }
+    .btn {
+      display: inline-block;
+      padding: 0.75rem 1.4rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: opacity 0.2s;
+    }
+    .btn:hover { opacity: 0.88; }
+    .btn-primary { background: var(--gold); color: #001b2c; }
+    .btn-outline { border: 1.5px solid var(--text); color: var(--text); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      padding: 1.5rem;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+    .card h3 { font-size: 1.1rem; margin-bottom: 0.5rem; color: var(--gold); }
+    .card p { color: var(--muted); font-size: 0.93rem; }
+    .tag {
+      display: inline-block;
+      margin-top: 0.75rem;
+      font-size: 0.78rem;
+      color: var(--text);
+      background: var(--accent);
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+    }
+    .links-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1rem; }
+    .links-row a {
+      color: var(--gold);
+      text-decoration: none;
+      border: 1px solid rgba(241, 194, 50, 0.4);
+      padding: 0.45rem 0.9rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    .links-row a:hover { background: rgba(241, 194, 50, 0.12); }
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      text-align: center;
+      padding: 2rem 5%;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    @media (max-width: 600px) {
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" class="brand">
+      <img src="favicon.png" alt="Logo Kevin Khairurrajwa">
+      <span>Kevin Khairurrajwa</span>
+    </a>
+    <nav>
+      <a href="#tentang">Tentang</a>
+      <a href="#layanan">Layanan</a>
+      <a href="#proyek">Proyek</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="badge">Website Portofolio Pribadi · Bandung, Indonesia</span>
+      <h1>Kevin Khairurrajwa Supriyatna</h1>
+      <p class="lead">
+        Selamat datang di <strong>website portofolio pribadi</strong> saya. Saya adalah seorang <strong>Multimedia Specialist &amp; Creative Producer</strong> berbasis di Bandung yang menampilkan koleksi proyek Desain Grafis, Videografi &amp; Editing, Fotografi Dokumenter, serta otomasi alur kerja kreatif berbasis AI untuk instansi, organisasi, dan brand.
+      </p>
+      <div class="btn-group">
+        <a href="https://www.kevinkhairurrajwa.site/work" target="_blank" rel="noopener" class="btn btn-primary">Lihat Galeri Karya Lengkap</a>
+        <a href="#kontak" class="btn btn-outline">Hubungi Saya</a>
+      </div>
+    </section>
+
+    <section id="tentang">
+      <h2>Tentang Saya</h2>
+      <p class="lead">
+        Berpengalaman sejak 2020 dalam produksi visual menyeluruh—mulai dari perancangan identitas visual, produksi cetak, manajemen konten media sosial, hingga dokumentasi acara tingkat kementerian dan daerah. Saya memadukan ketelitian visual dengan pemanfaatan teknologi AI untuk menghasilkan komunikasi digital yang rapi dan berdampak.
+      </p>
+    </section>
+
+    <section id="layanan">
+      <h2>Bidang Keahlian</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Graphic Design &amp; Branding</h3>
+          <p>Perancangan logo, panduan identitas visual, desain editorial, poster, hingga desain tekstil dan apparel siap cetak.</p>
+        </article>
+        <article class="card">
+          <h3>Videography &amp; Motion Graphics</h3>
+          <p>Produksi after movie, video peluncuran logo, bumper visual panggung LED, dan penyuntingan video kampanye.</p>
+        </article>
+        <article class="card">
+          <h3>Photography &amp; AI Creative</h3>
+          <p>Fotografi dokumenter acara resmi, liputan instansi, manajemen media sosial, serta otomasi alur kerja multimedia berbasis AI.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="proyek">
+      <h2>Proyek Pilihan</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Kemendikdasmen RI</h3>
+          <p>Dokumentasi foto dan laporan visual resmi untuk kegiatan workshop digitalisasi pendidikan di Bandung.</p>
+          <span class="tag">Event Documentation</span>
+        </article>
+        <article class="card">
+          <h3>Galura 65 &amp; PW IPM Jawa Barat</h3>
+          <p>Perancangan sistem branding lengkap, video after movie, hingga desain apparel resmi acara.</p>
+          <span class="tag">Visual Identity &amp; Video</span>
+        </article>
+        <article class="card">
+          <h3>Rapimwil PWPM Jawa Barat</h3>
+          <p>Pembuatan visual background panggung (motion graphics looping) dan pengelolaan konten media sosial.</p>
+          <span class="tag">Motion Graphics</span>
+        </article>
+        <article class="card">
+          <h3>Husne.co &amp; Rasasan</h3>
+          <p>Perancangan logo brand fashion hijab dan desain editorial untuk kebutuhan promosi komersial.</p>
+          <span class="tag">Branding &amp; Editorial</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <h2>Profil &amp; Kontak</h2>
+      <p class="lead">
+        Terbuka untuk kolaborasi proyek kreatif, produksi visual, maupun peluang kerja penuh waktu di Bandung dan sekitarnya.
+      </p>
+      <div class="links-row">
+        <a href="https://www.kevinkhairurrajwa.site/" target="_blank" rel="noopener">Website Galeri Utama</a>
+        <a href="https://www.linkedin.com/in/kevin-khairurrajwa" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.youtube.com/@kevinkhaa" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.behance.net/kevinkhaa" target="_blank" rel="noopener">Behance</a>
+        <a href="https://www.instagram.com/kevinkhaa_09/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://scholar.google.com/citations?user=D5rusTEAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+        <a href="mailto:kevinkhairurrajwa855@gmail.com">Email</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Kevin Khairurrajwa Supriyatna — Website Portofolio Pribadi. Bandung, Jawa Barat.</p>
+  </footer>
+
+</body>
+</html>
