@@ -1,0 +1,50 @@
+{
+  "projects": [
+    {
+      "title": "Rasasan",
+      "category": "Graphic Design",
+      "sub_category": "Graphic Design: Editorial Design",
+      "section": "Newest Project",
+      "description": "Desain editorial dan materi promosi visual untuk brand Rasasan.",
+      "images": [
+        "/assets/images/newest/rasasan-1.webp",
+        "/assets/images/newest/rasasan-2.webp",
+        "/assets/images/newest/rasasan-3.webp"
+      ],
+      "youtube_url": "",
+      "external_url": ""
+    },
+    {
+      "title": "RAPIMWIL PWPM JABAR",
+      "category": "Videography & Editing",
+      "sub_category": "Videography & Editing: Motion Graphics",
+      "section": "Newest Project",
+      "description": "Visual background main looping untuk panggung Rapimwil Pemuda Muhammadiyah Jabar 2026.",
+      "images": [],
+      "youtube_url": "https://www.youtube.com/watch?v=64PQPYnzuno",
+      "external_url": ""
+    },
+    {
+      "title": "husne : Hijab Brand",
+      "category": "Graphic Design",
+      "sub_category": "Branding & Design: Logo",
+      "section": "Featured Graphic Design",
+      "description": "Perancangan identitas visual dan logo adaptif untuk brand hijab Husne.co.",
+      "images": [
+        "/assets/images/graphic-design/husne.webp"
+      ],
+      "youtube_url": "",
+      "external_url": ""
+    },
+    {
+      "title": "Galura 65 Part Bandung",
+      "category": "Videography & Editing",
+      "sub_category": "Videography & Editing: After Movie",
+      "section": "Featured Videography",
+      "description": "Video after movie dokumentasi acara Galura 65 PW IPM Jawa Barat.",
+      "images": [],
+      "youtube_url": "https://www.youtube.com/watch?v=m8_xH292LY4",
+      "external_url": ""
+    }
+  ]
+}
