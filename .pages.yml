@@ -1,0 +1,116 @@
+media:
+  input: assets/images
+  output: /assets/images
+  categories: [image]
+  rename: safe
+
+content:
+  - name: site
+    label: Profil & Tautan Website
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: site_name
+        label: Nama Tampilan Header
+        type: string
+        required: true
+      - name: hero_banner
+        label: Gambar Banner Utama
+        type: image
+      - name: intro_text
+        label: Paragraf Pengantar Home
+        type: text
+        required: true
+      - name: about_text
+        label: Teks Tentang Saya (About)
+        type: text
+      - name: trusted_by_image
+        label: Gambar Logo Klien (Trusted By)
+        type: image
+      - name: email
+        label: Email Kontak
+        type: string
+      - name: location
+        label: Lokasi
+        type: string
+      - name: whatsapp_url
+        label: Link WhatsApp
+        type: string
+      - name: socials
+        label: Tautan Sosial Media & Profil
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label}"
+        fields:
+          - name: label
+            label: Nama Platform (contoh: LinkedIn, YouTube, Instagram)
+            type: string
+            required: true
+          - name: url
+            label: Link URL Lengkap
+            type: string
+            required: true
+
+  - name: portfolio
+    label: Portofolio Karya
+    type: file
+    path: data/portfolio.json
+    format: json
+    fields:
+      - name: projects
+        label: Daftar Proyek
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{title} — {category}"
+        fields:
+          - name: title
+            label: Judul Proyek
+            type: string
+            required: true
+          - name: category
+            label: Kategori Utama
+            type: select
+            required: true
+            options:
+              values:
+                - Graphic Design
+                - Videography & Editing
+                - Photography
+                - Social Media
+                - Textile Design
+                - Website
+                - Artificial Intelligence
+          - name: sub_category
+            label: Label Sub-Kategori (contoh: Branding & Design: Logo)
+            type: string
+          - name: section
+            label: Tampilkan di Bagian Home
+            type: select
+            options:
+              values:
+                - Newest Project
+                - Featured Graphic Design
+                - Featured Videography
+                - Featured Photography
+                - Arsip Work Saja
+          - name: description
+            label: Deskripsi Singkat Proyek
+            type: text
+          - name: images
+            label: Upload Gambar Karya (Bisa lebih dari 1 untuk Slider)
+            type: image
+            options:
+              multiple:
+                max: 15
+              extensions: [webp, jpg, jpeg, png]
+          - name: youtube_url
+            label: Link Video YouTube (Kosongkan jika bukan video)
+            type: string
+          - name: external_url
+            label: Link Eksternal / Detail Karya (Opsional)
+            type: string
